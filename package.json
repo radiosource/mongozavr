@@ -7,7 +7,7 @@
     "url": "https://github.com/radiosource/mongozavr/issues"
   },
   "dependencies": {
-    "mongodb": "3.5.2"
+    "mongodb": "7.9.0"
   },
   "deprecated": false,
   "description": "Simple client for mongodb",
